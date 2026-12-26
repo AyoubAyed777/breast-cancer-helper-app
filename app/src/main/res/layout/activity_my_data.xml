@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/pink_bg"
+    android:background="?attr/colorSurface"
     android:fillViewport="true">
 
     <LinearLayout
@@ -14,8 +15,8 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="⚙️ Mes Données &amp; Droits (M7)"
-            android:textColor="@color/pink_primary"
+            android:text="@string/my_data_title"
+            android:textColor="?attr/colorPrimary"
             android:textSize="22sp"
             android:textStyle="bold" />
 
@@ -23,57 +24,86 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Conformément aux principes de protection des données dès la conception, vous pouvez gérer vos consentements et exercer vos droits à tout moment."
-            android:textColor="@color/gray_dark"
-            android:textSize="13sp" />
+            android:text="@string/my_data_desc"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="13sp"
+            android:lineSpacingExtra="2dp" />
 
-        <TextView
-            android:layout_width="wrap_content"
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:text="Gestion des Consentements"
-            android:textColor="@color/black"
-            android:textSize="16sp"
-            android:textStyle="bold" />
+            app:cardCornerRadius="16dp"
+            app:cardElevation="1dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="?attr/colorOutline"
+            app:cardBackgroundColor="?attr/colorSurface">
 
-        <Switch
-            android:id="@+id/switchMyServiceConsent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="Consentement Utilisation du service" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
 
-        <Switch
-            android:id="@+id/switchMyHealthConsent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Consentement Données de santé" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_manage_consents"
+                    android:textColor="?attr/colorOnSurface"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
-        <Switch
-            android:id="@+id/switchMySurveyConsent"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:text="Consentement Enquête &amp; Satisfaction" />
+                <Switch
+                    android:id="@+id/switchMyServiceConsent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/switch_consent_service"
+                    android:textSize="14sp"
+                    android:minHeight="48dp" />
 
-        <Button
+                <Switch
+                    android:id="@+id/switchMyHealthConsent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/switch_consent_health"
+                    android:textSize="14sp"
+                    android:minHeight="48dp" />
+
+                <Switch
+                    android:id="@+id/switchMySurveyConsent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/switch_consent_survey"
+                    android:textSize="14sp"
+                    android:minHeight="48dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnExportData"
+            style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="52dp"
             android:layout_marginTop="24dp"
-            android:text="📥 Exporter mes données (Format JSON)"
-            android:backgroundTint="@color/pink_primary"
-            android:textColor="@color/white" />
+            android:text="@string/btn_export_data"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:strokeColor="?attr/colorPrimary" />
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnDeleteAccount"
+            style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="52dp"
             android:layout_marginTop="16dp"
-            android:text="🗑️ Demander la suppression de mon compte"
-            android:backgroundTint="@color/red_danger"
-            android:textColor="@color/white" />
+            android:text="@string/btn_delete_account"
+            android:textColor="?attr/colorError"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:strokeColor="?attr/colorError" />
 
     </LinearLayout>
 </ScrollView>

@@ -49,6 +49,10 @@
     <string name="m6_desc">مراكز الأورام، الجمعيات، الدعم النفسي والكنام CNAM</string>
     <string name="m7_title">M7. بياناتي وحقوقي</string>
     <string name="m7_desc">سحب الموافقات، تصدير البيانات أو حذف الحساب</string>
+    <string name="m8_title">M8. اللعبة التعليمية (اختياري)</string>
+    <string name="m8_desc">اختبار تفاعلي قبلي وبعدي حول الصحة والوقاية</string>
+    <string name="m9_title">M9. الاستبيان والرضا (اختياري)</string>
+    <string name="m9_desc">استبيان الرضا والاحتياجات غير المستجابة</string>
 
     <string name="health_space_title">فضاء الصحة (M3)</string>
     <string name="health_no_consent_warning">لم تقمي بمنح الموافقة على البيانات الصحية. هذا الفضاء مخفي. يمكنك تعديل موافقاتك في قسم \'بياناتي\'.</string>

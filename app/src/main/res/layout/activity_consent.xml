@@ -62,14 +62,15 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
 
-                <com.google.android.material.materialswitch.MaterialSwitch
+                <Switch
                     android:id="@+id/switchConsentService"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:checked="true"
                     android:text="@string/switch_consent_service"
-                    android:textSize="14sp" />
+                    android:textSize="14sp"
+                    android:minHeight="48dp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -106,14 +107,15 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
 
-                <com.google.android.material.materialswitch.MaterialSwitch
+                <Switch
                     android:id="@+id/switchConsentHealth"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:checked="true"
                     android:text="@string/switch_consent_health"
-                    android:textSize="14sp" />
+                    android:textSize="14sp"
+                    android:minHeight="48dp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -150,14 +152,15 @@
                     android:textColor="?attr/colorOnSurfaceVariant"
                     android:textSize="13sp" />
 
-                <com.google.android.material.materialswitch.MaterialSwitch
+                <Switch
                     android:id="@+id/switchConsentSurvey"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
                     android:checked="false"
                     android:text="@string/switch_consent_survey"
-                    android:textSize="14sp" />
+                    android:textSize="14sp"
+                    android:minHeight="48dp" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

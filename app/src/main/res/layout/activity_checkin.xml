@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/pink_bg"
+    android:background="?attr/colorSurface"
     android:fillViewport="true">
 
     <LinearLayout
@@ -14,8 +15,8 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="📋 Nouveau Bilan des Effets Secondaires"
-            android:textColor="@color/pink_primary"
+            android:text="@string/checkin_title"
+            android:textColor="?attr/colorPrimary"
             android:textSize="20sp"
             android:textStyle="bold" />
 
@@ -23,61 +24,86 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Sélectionnez les symptômes ou effets ressentis aujourd'hui :"
-            android:textColor="@color/gray_dark"
+            android:text="@string/checkin_subtitle"
+            android:textColor="?attr/colorOnSurfaceVariant"
             android:textSize="14sp" />
 
-        <CheckBox
-            android:id="@+id/cbFatigue"
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
-            android:text="Fatigue intense / Épuisement" />
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="1dp"
+            app:strokeWidth="1dp"
+            app:strokeColor="?attr/colorOutline"
+            app:cardBackgroundColor="?attr/colorSurface">
 
-        <CheckBox
-            android:id="@+id/cbNausea"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Nausées / Vomissements" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
 
-        <CheckBox
-            android:id="@+id/cbPain"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Douleurs articulaires ou musculaires" />
+                <CheckBox
+                    android:id="@+id/cbFatigue"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_fatigue"
+                    android:textColor="?attr/colorOnSurface" />
 
-        <CheckBox
-            android:id="@+id/cbHairLoss"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Chute de cheveux (Alopécie)" />
+                <CheckBox
+                    android:id="@+id/cbNausea"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_nausea"
+                    android:textColor="?attr/colorOnSurface" />
 
-        <CheckBox
-            android:id="@+id/cbNeuropathy"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Névralgie / Engourdissements des extrémités" />
+                <CheckBox
+                    android:id="@+id/cbPain"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_pain"
+                    android:textColor="?attr/colorOnSurface" />
 
-        <CheckBox
-            android:id="@+id/cbInsomnia"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Troubles du sommeil / Insomnie" />
+                <CheckBox
+                    android:id="@+id/cbHairLoss"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_hairloss"
+                    android:textColor="?attr/colorOnSurface" />
 
-        <CheckBox
-            android:id="@+id/cbAnxiety"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Anxiété / Sautes d'humeur" />
+                <CheckBox
+                    android:id="@+id/cbNeuropathy"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_neuropathy"
+                    android:textColor="?attr/colorOnSurface" />
 
-        <Button
+                <CheckBox
+                    android:id="@+id/cbInsomnia"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_insomnia"
+                    android:textColor="?attr/colorOnSurface" />
+
+                <CheckBox
+                    android:id="@+id/cbAnxiety"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="@string/symptom_anxiety"
+                    android:textColor="?attr/colorOnSurface" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSaveCheckin"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="52dp"
             android:layout_marginTop="24dp"
-            android:text="Enregistrer le Bilan"
-            android:backgroundTint="@color/pink_primary"
-            android:textColor="@color/white" />
+            android:text="@string/btn_save_checkin"
+            android:textSize="15sp"
+            app:cornerRadius="12dp"
+            app:backgroundTint="?attr/colorPrimary" />
 
     </LinearLayout>
 </ScrollView>

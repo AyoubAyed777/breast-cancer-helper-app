@@ -49,6 +49,10 @@
     <string name="m6_desc">Centres d\'oncologie, associations, soutien psychologique &amp; CNAM</string>
     <string name="m7_title">M7. Mes Données &amp; Droits</string>
     <string name="m7_desc">Retirer mes consentements, exporter mes données ou supprimer mon compte</string>
+    <string name="m8_title">M8. Jeu Éducatif (Bonus)</string>
+    <string name="m8_desc">Quiz interactif avant/après sur la santé et la prévention</string>
+    <string name="m9_title">M9. Enquête &amp; Satisfaction (Bonus)</string>
+    <string name="m9_desc">Questionnaire de satisfaction et besoins non couverts</string>
 
     <string name="health_space_title">Mon Espace Santé (M3)</string>
     <string name="health_no_consent_warning">Vous n\'avez pas accordé le consentement pour les données de santé. Cet espace est masqué. Vous pouvez modifier vos consentements dans \'Mes Données\'.</string>

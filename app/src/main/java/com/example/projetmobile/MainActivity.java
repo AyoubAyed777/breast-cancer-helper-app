@@ -19,11 +19,11 @@ public class MainActivity extends AppCompatActivity {
         SessionManager sessionManager = new SessionManager(this);
         User user = sessionManager.getUser();
 
-        TextView tvWelcome = findViewById(R.id.tvWelcomeUser);
         TextView tvPid = findViewById(R.id.tvUserPidInfo);
 
         if (user != null) {
-            tvPid.setText("ID Pseudonyme : " + user.getUserPid());
+            String prefix = getResources().getString(R.string.main_id_prefix);
+            tvPid.setText(prefix + user.getUserPid());
         }
 
         findViewById(R.id.cardHealthSpace).setOnClickListener(v ->
@@ -40,5 +40,11 @@ public class MainActivity extends AppCompatActivity {
 
         findViewById(R.id.cardMyData).setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, MyDataActivity.class)));
+
+        findViewById(R.id.cardGame).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, GameModuleActivity.class)));
+
+        findViewById(R.id.cardSurvey).setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, SurveyActivity.class)));
     }
 }

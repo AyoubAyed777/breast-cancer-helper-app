@@ -7,6 +7,7 @@ import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.Spinner;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -25,6 +26,7 @@ public class DirectoryActivity extends AppCompatActivity {
     private List<Organisation> filteredOrgs;
     private OrganisationAdapter adapter;
     private Spinner spinnerGov, spinnerType;
+    private TextView tvEmptyState;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -37,6 +39,7 @@ public class DirectoryActivity extends AppCompatActivity {
         spinnerGov = findViewById(R.id.spinnerFilterGov);
         spinnerType = findViewById(R.id.spinnerFilterType);
         RecyclerView rv = findViewById(R.id.rvOrganisations);
+        tvEmptyState = findViewById(R.id.tvDirectoryEmptyState);
 
         String[] govs = new String[]{"Tous gouvernorats", "TN-11", "TN-31", "TN-51", "TN-61"};
         String[] types = new String[]{"Tous types", "Oncologie", "Psychologique", "Pairs / Soutien", "Aide CNAM"};
@@ -77,6 +80,9 @@ public class DirectoryActivity extends AppCompatActivity {
             if (matchGov && matchType) {
                 filteredOrgs.add(org);
             }
+        }
+        if (tvEmptyState != null) {
+            tvEmptyState.setVisibility(filteredOrgs.isEmpty() ? View.VISIBLE : View.GONE);
         }
         adapter.notifyDataSetChanged();
     }

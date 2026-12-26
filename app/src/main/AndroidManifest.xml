@@ -35,6 +35,8 @@
         <activity android:name=".ChatActivity" android:exported="false" />
         <activity android:name=".DirectoryActivity" android:exported="false" />
         <activity android:name=".MyDataActivity" android:exported="false" />
+        <activity android:name=".GameModuleActivity" android:exported="false" />
+        <activity android:name=".SurveyActivity" android:exported="false" />
 
     </application>
 

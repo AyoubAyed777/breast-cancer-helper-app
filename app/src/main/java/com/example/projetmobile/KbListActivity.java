@@ -4,7 +4,9 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
+import android.view.View;
 import android.widget.EditText;
+import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
@@ -22,6 +24,7 @@ public class KbListActivity extends AppCompatActivity {
     private List<KbItem> allItems;
     private List<KbItem> filteredList;
     private KbAdapter adapter;
+    private TextView tvEmptyState;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -33,6 +36,7 @@ public class KbListActivity extends AppCompatActivity {
 
         EditText etSearch = findViewById(R.id.etSearchKb);
         RecyclerView rv = findViewById(R.id.rvKbItems);
+        tvEmptyState = findViewById(R.id.tvKbEmptyState);
 
         rv.setLayoutManager(new LinearLayoutManager(this));
         adapter = new KbAdapter(filteredList, item -> {
@@ -70,6 +74,7 @@ public class KbListActivity extends AppCompatActivity {
                 }
             }
         }
+        tvEmptyState.setVisibility(filteredList.isEmpty() ? View.VISIBLE : View.GONE);
         adapter.notifyDataSetChanged();
     }
 }
