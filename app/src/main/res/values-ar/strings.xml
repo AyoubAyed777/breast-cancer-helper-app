@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">شِفاء - رفيق الصحة</string>
+    <string name="splash_title">🎀 شِفاء</string>
+    <string name="splash_subtitle">رفيقك للدعم والمرافقة الصحية</string>
+
+    <string name="age_title">مرحباً بك في شِفاء</string>
+    <string name="age_module_subtitle">الموحدة M1: التأكد من السن</string>
+    <string name="age_description">استخدام هذا التطبيق مخصص للأشخاص الذين تبلغ أعمارهم 18 عاماً أو أكثر (المريضات والمحاربات المتعافيات من سرطان الثدي).</string>
+    <string name="age_question">هل تؤكدين أن عمرك 18 عاماً أو أكثر؟</string>
+    <string name="btn_age_confirm">نعم، عمري 18 عاماً أو أكثر</string>
+    <string name="btn_age_refuse">لا، عمري أقل من 18 عاماً</string>
+    <string name="age_refuse_error">تعذر التسجيل: تطبيق شفاء مخصص حصرياً للبالغات (18 سنة فما فوق). إذا كنت أقل من 18 سنة، يرجى الاتصال بالفريق الطبي أو بالولي الشرعي.</string>
+
+    <string name="consent_title">سجل الموافقات (M1)</string>
+    <string name="consent_subtitle">يرجى تحديد أذوناتك. يتم تسجيل كل موافقة بشكل منفصل وفقاً لمبادئ حماية البيانات منذ التصميم.</string>
+    <string name="consent_service_title">1. استخدام خدمات شِفاء (إجباري)</string>
+    <string name="consent_service_desc">يتيح الوصول إلى المساعد المحادث، المقالات الطبية والدليل الخدمي.</string>
+    <string name="switch_consent_service">أوافق على استخدام الخدمة (v1.0)</string>
+    <string name="consent_health_title">2. البيانات الصحية (فضاء الصحة)</string>
+    <string name="consent_health_desc">يتيح تسجيل ومتابعة مسار العلاج وحصيلة الأعراض الجانبية.</string>
+    <string name="switch_consent_health">أوافق على معالجة البيانات الصحية (v1.0)</string>
+    <string name="consent_survey_title">3. الاستبيانات وتحسين الخدمة</string>
+    <string name="consent_survey_desc">يتيح استقبال استبيانات اختيارية لتحسين مرافقة المريضات.</string>
+    <string name="switch_consent_survey">أوافق على المشاركة في الاستبيانات (v1.0)</string>
+    <string name="btn_continue">متابعة</string>
+
+    <string name="register_title">إنشاء الملف الشخصي (M1 &amp; M2)</string>
+    <string name="register_subtitle">معلوماتك المباشرة مفصولة عن بيانات الاستخدام عبر معرف مشفر UUID.</string>
+    <string name="label_phone">رقم الهاتف (محاكاة ومشفر)</string>
+    <string name="hint_phone">+216 98 123 456</string>
+    <string name="label_age_band">الفئة العمرية</string>
+    <string name="label_governorate">ولاية الإقامة (تونس)</string>
+    <string name="label_language">اللغة المفضلة</string>
+    <string name="btn_create_account">تأكيد وإنشاء الحساب</string>
+    <string name="toast_phone_invalid">يرجى إدخال رقم هاتف صالح (8 أرقام على الأقل).</string>
+    <string name="toast_account_created">تم إنشاء الحساب بنجاح (الهوية مشفرة ورسالة التأكيد مؤكدة)</string>
+
+    <string name="main_welcome">مرحباً بك في شِفاء 🎀</string>
+    <string name="main_id_prefix">المعرف المستعار: </string>
+    <string name="menu_title">قائمة الخدمات</string>
+    <string name="m3_title">M3. فضاء الصحة</string>
+    <string name="m3_desc">مسار العلاج، متابعة الأعراض الجانبية والخصوبة</string>
+    <string name="m4_title">M4. المحتوى الطبي المعتمد</string>
+    <string name="m4_desc">مكتبة المقالات الطبية المعتمدة من الأطباء</string>
+    <string name="m5_title">M5. المساعد المحادث</string>
+    <string name="m5_desc">مجيب آلي للإصغاء والرد (بالدارجة، الفرنسية والعربية)</string>
+    <string name="m6_title">M6. دليل الخدمات</string>
+    <string name="m6_desc">مراكز الأورام، الجمعيات، الدعم النفسي والكنام CNAM</string>
+    <string name="m7_title">M7. بياناتي وحقوقي</string>
+    <string name="m7_desc">سحب الموافقات، تصدير البيانات أو حذف الحساب</string>
+
+    <string name="health_space_title">فضاء الصحة (M3)</string>
+    <string name="health_no_consent_warning">لم تقمي بمنح الموافقة على البيانات الصحية. هذا الفضاء مخفي. يمكنك تعديل موافقاتك في قسم \'بياناتي\'.</string>
+    <string name="label_care_pathway">مسار العلاج الخاص بي</string>
+    <string name="label_cancer_type">نوع السرطان</string>
+    <string name="label_care_phase">مرحلة العلاج</string>
+    <string name="label_diagnosis_period">تاريخ التشخيص</string>
+    <string name="cb_fertility">أرغب في الحصول على معلومات حول الخصوبة</string>
+    <string name="btn_save_pathway">حفظ مسار العلاج</string>
+    <string name="label_checkin_section">حصيلة الأعراض الجانبية</string>
+    <string name="btn_new_checkin">تسجيل حصيلة جديدة اليوم</string>
+    <string name="label_checkin_history">سجل الحصيلات السابقة:</string>
+    <string name="no_checkin_history">لا توجد حصيلة أعراض جانبية مسجلة حتى الآن.</string>
+
+    <string name="checkin_title">حصيلة جديدة للأعراض الجانبية</string>
+    <string name="checkin_subtitle">حددي الأعراض التي تشعرين بها اليوم:</string>
+    <string name="symptom_fatigue">تعب شديد / إرهاق</string>
+    <string name="symptom_nausea">غثيان / تقيؤ</string>
+    <string name="symptom_pain">آلام المفاصل أو العضلات</string>
+    <string name="symptom_hairloss">تساقط الشعر</string>
+    <string name="symptom_neuropathy">خدر أو تنميل الأطراف</string>
+    <string name="symptom_insomnia">اضطرابات النوم / أرق</string>
+    <string name="symptom_anxiety">قلق / تقلبات المزاج</string>
+    <string name="btn_save_checkin">حفظ الحصيلة</string>
+    <string name="toast_checkin_empty">يرجى تحديد عرض واحد على الأقل.</string>
+    <string name="toast_checkin_saved">تم حفظ الحصيلة بنجاح.</string>
+
+    <string name="kb_list_title">المحتوى الطبي المعتمد (M4)</string>
+    <string name="hint_kb_search">بحث بكلمة مفتاحية (مثل: تعب، تساقط الشعر)...</string>
+    <string name="empty_kb_search">لا توجد مقالة طبية تطابق بحثك.</string>
+    <string name="disclaimer_title">تنبيه طبي مهم</string>
+    <string name="disclaimer_text">هذه المعلومات الطبية معتمدة للاسترشاد فقط ولا تعوض التشخيص أو الوصفة الطبية. لأي استشارة خاصة، يرجى دائماً مراجعة طبيبك المباشر.</string>
+
+    <string name="chat_title">المساعد شِفاء (M5)</string>
+    <string name="chat_disclaimer">لا يحل محل التشخيص الطبي - في الحالات المستعجلة اتصلي بطبيبك</string>
+    <string name="chat_distress_alert_title">موارد المساعدة العاجلة</string>
+    <string name="chat_distress_alert_desc">لقد لاحظنا عبارات تعبر عن ضيق أو حزن. لست وحدك. اتصلي بخط المساعدة المجاني أو بالطوارئ:</string>
+    <string name="btn_call_emergency">الاتصال بخط المساعدة شِفاء</string>
+    <string name="hint_chat">اطرحي سؤالك (بالدارجة، الفرنسية، العربية)...</string>
+    <string name="btn_send">إرسال</string>
+
+    <string name="directory_title">دليل الخدمات (M6)</string>
+    <string name="directory_subtitle">تصفية حسب الولاية ونوع الخدمة:</string>
+    <string name="empty_directory_search">لا توجد خدمة تطابق الخيارات المختارة.</string>
+    <string name="btn_call_service">الاتصال بالخدمة</string>
+
+    <string name="my_data_title">بياناتي وحقوقي (M7)</string>
+    <string name="my_data_desc">وفقاً لمبادئ حماية البيانات، يمكنك إدارة موافقاتك وممارسة حقوقك في أي وقت.</string>
+    <string name="label_manage_consents">إدارة الموافقات</string>
+    <string name="btn_export_data">تصدير بياناتي (بصيغة JSON)</string>
+    <string name="btn_delete_account">طلب حذف حسابي</string>
+    <string name="dialog_delete_title">حذف الحساب</string>
+    <string name="dialog_delete_msg">هل أنت متأكدة من رغبتك في حذف حسابك؟ سيتم حذف بياناتك الشخصية نهائياً وفقاً لقواعد حماية المعطيات.</string>
+    <string name="btn_confirm_delete">نعم، حذف الحساب</string>
+    <string name="btn_cancel">إلغاء</string>
+</resources>

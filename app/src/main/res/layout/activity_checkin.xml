@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pink_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📋 Nouveau Bilan des Effets Secondaires"
+            android:textColor="@color/pink_primary"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Sélectionnez les symptômes ou effets ressentis aujourd'hui :"
+            android:textColor="@color/gray_dark"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbFatigue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Fatigue intense / Épuisement" />
+
+        <CheckBox
+            android:id="@+id/cbNausea"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nausées / Vomissements" />
+
+        <CheckBox
+            android:id="@+id/cbPain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Douleurs articulaires ou musculaires" />
+
+        <CheckBox
+            android:id="@+id/cbHairLoss"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chute de cheveux (Alopécie)" />
+
+        <CheckBox
+            android:id="@+id/cbNeuropathy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Névralgie / Engourdissements des extrémités" />
+
+        <CheckBox
+            android:id="@+id/cbInsomnia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Troubles du sommeil / Insomnie" />
+
+        <CheckBox
+            android:id="@+id/cbAnxiety"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Anxiété / Sautes d'humeur" />
+
+        <Button
+            android:id="@+id/btnSaveCheckin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Enregistrer le Bilan"
+            android:backgroundTint="@color/pink_primary"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+</ScrollView>

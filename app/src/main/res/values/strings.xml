@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CHIFAA - Compagnon Santé</string>
+    <string name="splash_title">🎀 CHIFAA</string>
+    <string name="splash_subtitle">Votre compagnon d\'accompagnement &amp; de santé</string>
+
+    <string name="age_title">Bienvenue sur CHIFAA</string>
+    <string name="age_module_subtitle">Module M1 : Vérification d\'âge</string>
+    <string name="age_description">L\'utilisation de cette application est réservée aux personnes âgées de 18 ans ou plus (patientes ou survivantes touchées par le cancer du sein).</string>
+    <string name="age_question">Confirmez-vous avoir 18 ans ou plus ?</string>
+    <string name="btn_age_confirm">Oui, j\'ai 18 ans ou plus</string>
+    <string name="btn_age_refuse">Non, j\'ai moins de 18 ans</string>
+    <string name="age_refuse_error">Inscription impossible : L\'application CHIFAA est strictement réservée aux personnes de 18 ans et plus. Si vous êtes mineure, veuillez contacter votre équipe soignante ou un tuteur légal.</string>
+
+    <string name="consent_title">Registre des Consentements (M1)</string>
+    <string name="consent_subtitle">Veuillez définir vos autorisations. Chaque accord est enregistré séparément selon les principes de protection des données dès la conception.</string>
+    <string name="consent_service_title">1. Utilisation des services CHIFAA (Obligatoire)</string>
+    <string name="consent_service_desc">Permet d\'accéder au compagnon conversationnel, aux fiches médicales et à l\'annuaire.</string>
+    <string name="switch_consent_service">J\'accepte l\'utilisation du service (v1.0)</string>
+    <string name="consent_health_title">2. Données de Santé (Espace Santé)</string>
+    <string name="consent_health_desc">Permet de saisir et consulter votre parcours de soin et votre bilan des effets secondaires.</string>
+    <string name="switch_consent_health">J\'autorise le traitement des données de santé (v1.0)</string>
+    <string name="consent_survey_title">3. Enquêtes &amp; Amélioration du service</string>
+    <string name="consent_survey_desc">Permet de recevoir des questionnaires facultatifs pour améliorer l\'accompagnement des patientes.</string>
+    <string name="switch_consent_survey">J\'accepte d\'être sollicitée pour des enquêtes (v1.0)</string>
+    <string name="btn_continue">Continuer</string>
+
+    <string name="register_title">Création de profil (M1 &amp; M2)</string>
+    <string name="register_subtitle">Vos identifiants directs sont séparés de vos données d\'utilisation via un identifiant pseudonyme UUID.</string>
+    <string name="label_phone">Numéro de Téléphone (Simulé &amp; Chiffré)</string>
+    <string name="hint_phone">+216 98 123 456</string>
+    <string name="label_age_band">Tranche d\'âge</string>
+    <string name="label_governorate">Gouvernorat de résidence (Tunisie)</string>
+    <string name="label_language">Langue préférée</string>
+    <string name="btn_create_account">Valider et Créer mon Compte</string>
+    <string name="toast_phone_invalid">Veuillez entrer un numéro de téléphone valide (au moins 8 chiffres).</string>
+    <string name="toast_account_created">Compte créé avec succès (Identités chiffrées &amp; SMS validé)</string>
+
+    <string name="main_welcome">Bienvenue sur CHIFAA 🎀</string>
+    <string name="main_id_prefix">ID Pseudonyme : </string>
+    <string name="menu_title">Menu des Modules</string>
+    <string name="m3_title">M3. Espace Santé</string>
+    <string name="m3_desc">Mon parcours de soin, bilan des effets secondaires &amp; fertilité</string>
+    <string name="m4_title">M4. Contenus Validés</string>
+    <string name="m4_desc">Bibliothèque de fiches médicales approuvées par des cliniciens</string>
+    <string name="m5_title">M5. Compagnon Conversationnel</string>
+    <string name="m5_desc">Chatbot de réponse et écoute bienveillante (Darija / FR / Arabe)</string>
+    <string name="m6_title">M6. Annuaire de Services</string>
+    <string name="m6_desc">Centres d\'oncologie, associations, soutien psychologique &amp; CNAM</string>
+    <string name="m7_title">M7. Mes Données &amp; Droits</string>
+    <string name="m7_desc">Retirer mes consentements, exporter mes données ou supprimer mon compte</string>
+
+    <string name="health_space_title">Mon Espace Santé (M3)</string>
+    <string name="health_no_consent_warning">Vous n\'avez pas accordé le consentement pour les données de santé. Cet espace est masqué. Vous pouvez modifier vos consentements dans \'Mes Données\'.</string>
+    <string name="label_care_pathway">Mon Parcours de Soin</string>
+    <string name="label_cancer_type">Type de cancer</string>
+    <string name="label_care_phase">Étape du parcours</string>
+    <string name="label_diagnosis_period">Ancienneté du diagnostic</string>
+    <string name="cb_fertility">Je souhaite recevoir des informations sur la fertilité</string>
+    <string name="btn_save_pathway">Enregistrer mon parcours</string>
+    <string name="label_checkin_section">Bilan des Effets Secondaires</string>
+    <string name="btn_new_checkin">Saisir un nouveau bilan aujourd\'hui</string>
+    <string name="label_checkin_history">Historique des bilans :</string>
+    <string name="no_checkin_history">Aucun bilan d\'effets secondaires enregistré pour le moment.</string>
+
+    <string name="checkin_title">Nouveau Bilan des Effets Secondaires</string>
+    <string name="checkin_subtitle">Sélectionnez les symptômes ou effets ressentis aujourd\'hui :</string>
+    <string name="symptom_fatigue">Fatigue intense / Épuisement</string>
+    <string name="symptom_nausea">Nausées / Vomissements</string>
+    <string name="symptom_pain">Douleurs articulaires ou musculaires</string>
+    <string name="symptom_hairloss">Chute de cheveux (Alopécie)</string>
+    <string name="symptom_neuropathy">Névralgie / Engourdissements des extrémités</string>
+    <string name="symptom_insomnia">Troubles du sommeil / Insomnie</string>
+    <string name="symptom_anxiety">Anxiété / Sautes d\'humeur</string>
+    <string name="btn_save_checkin">Enregistrer le Bilan</string>
+    <string name="toast_checkin_empty">Veuillez cocher au moins un symptôme ou effet secondaire.</string>
+    <string name="toast_checkin_saved">Bilan enregistré avec succès.</string>
+
+    <string name="kb_list_title">Contenus Médicaux Validés (M4)</string>
+    <string name="hint_kb_search">Rechercher par mot-clé (ex: fatigue, alopécie)...</string>
+    <string name="empty_kb_search">Aucune fiche médicale ne correspond à votre recherche.</string>
+    <string name="disclaimer_title">Avertissement Médical</string>
+    <string name="disclaimer_text">Ces informations médicales sont validées à titre indicatif et ne constituent pas un diagnostic ou une ordonnance. Pour tout conseil spécifique ou symptôme, veuillez toujours consulter votre médecin référent.</string>
+
+    <string name="chat_title">Compagnon CHIFAA (M5)</string>
+    <string name="chat_disclaimer">Aucun diagnostic médical - En cas d\'urgence contactez vos soignants</string>
+    <string name="chat_distress_alert_title">Ressources d\'Aide d\'Urgence</string>
+    <string name="chat_distress_alert_desc">Nous avons détecté des mots exprimant de la détresse. Vous n\'êtes pas seule. Appelez la ligne d\'écoute gratuite ou les urgences :</string>
+    <string name="btn_call_emergency">Appeler la ligne d\'assistance CHIFAA</string>
+    <string name="hint_chat">Posez votre question (Darija, FR, Arabe)...</string>
+    <string name="btn_send">Envoyer</string>
+
+    <string name="directory_title">Annuaire de Services (M6)</string>
+    <string name="directory_subtitle">Filtrer par gouvernorat et type de service :</string>
+    <string name="empty_directory_search">Aucun service ne correspond aux filtres sélectionnés.</string>
+    <string name="btn_call_service">Appeler le service</string>
+
+    <string name="my_data_title">Mes Données &amp; Droits (M7)</string>
+    <string name="my_data_desc">Conformément aux principes de protection des données dès la conception, vous pouvez gérer vos consentements et exercer vos droits à tout moment.</string>
+    <string name="label_manage_consents">Gestion des Consentements</string>
+    <string name="btn_export_data">Exporter mes données (Format JSON)</string>
+    <string name="btn_delete_account">Demander la suppression de mon compte</string>
+    <string name="dialog_delete_title">Supprimer mon compte</string>
+    <string name="dialog_delete_msg">Êtes-vous sûre de vouloir supprimer votre compte ? Vos données personnelles seront supprimées définitivement conformément aux règles de protection des données.</string>
+    <string name="btn_confirm_delete">Oui, supprimer</string>
+    <string name="btn_cancel">Annuler</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Palette - Light Theme -->
+    <color name="md_theme_primary">#C00054</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#FFD9E2</color>
+    <color name="md_theme_onPrimaryContainer">#3E0017</color>
+    <color name="md_theme_secondary">#74565F</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#FFD9E2</color>
+    <color name="md_theme_onSecondaryContainer">#2B151C</color>
+    <color name="md_theme_background">#FAFAFA</color>
+    <color name="md_theme_onBackground">#1C1B1F</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#1C1B1F</color>
+    <color name="md_theme_surfaceVariant">#F2DDE1</color>
+    <color name="md_theme_onSurfaceVariant">#514347</color>
+    <color name="md_theme_outline">#837377</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_errorContainer">#FFDAD6</color>
+    <color name="md_theme_onError">#FFFFFF</color>
+
+    <!-- Legacy / Compatibility Colors -->
+    <color name="pink_primary">#C00054</color>
+    <color name="pink_primary_dark">#8B003A</color>
+    <color name="pink_accent">#E91E63</color>
+    <color name="pink_light">#FFD9E2</color>
+    <color name="pink_bg">#FAFAFA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1C1B1F</color>
+    <color name="gray_dark">#4A454E</color>
+    <color name="gray_light">#E6E1E5</color>
+    <color name="green_success">#2E7D32</color>
+    <color name="red_danger">#B3261E</color>
+    <color name="orange_warning">#E65100</color>
+</resources>
