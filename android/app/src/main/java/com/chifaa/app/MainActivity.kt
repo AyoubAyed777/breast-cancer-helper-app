@@ -26,6 +26,11 @@ private val GOV_CODES = listOf(11, 12, 13, 14, 21, 22, 23, 31, 32, 33, 34, 41,
     42, 43, 51, 52, 53, 61, 71, 72, 73, 81, 82, 83).map { "TN-$it" }
 
 class MainActivity : ComponentActivity() {
+    override fun onStop() {
+        super.onStop()
+        AppLock.leftAt = android.os.SystemClock.elapsedRealtime()
+    }
+
     override fun attachBaseContext(base: Context) = super.attachBaseContext(localized(base))
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,7 +41,7 @@ class MainActivity : ComponentActivity() {
                     Column(
                         Modifier.safeDrawingPadding().verticalScroll(rememberScrollState()).padding(24.dp),
                         verticalArrangement = Arrangement.spacedBy(16.dp)
-                    ) { Onboarding() }
+                    ) { Locked { Onboarding() } }
                 }
             }
         }
@@ -58,7 +63,7 @@ suspend fun request(method: String, path: String, body: JSONObject? = null, toke
             }
             val ok = c.responseCode < 300
             val text = (if (ok) c.inputStream else c.errorStream).bufferedReader().readText()
-            if (!ok) error(text)
+            if (!ok) throw ApiError(c.responseCode)
             text
         } finally {
             c.disconnect()
@@ -150,7 +155,7 @@ fun Account(register: Boolean, health: Boolean, survey: Boolean, onDone: () -> U
             try {
                 block()
             } catch (e: Exception) {
-                error = e.message ?: e.toString()
+                error = friendly(context, e)
             }
             busy = false
         }
@@ -182,5 +187,5 @@ fun Account(register: Boolean, health: Boolean, survey: Boolean, onDone: () -> U
     }, Modifier.fillMaxWidth(), enabled = !busy && code.length == 6) {
         Text(stringResource(if (register) R.string.register else R.string.login))
     }
-    if (error.isNotEmpty()) Text(stringResource(R.string.error, error), color = MaterialTheme.colorScheme.error)
+    if (error.isNotEmpty()) Text(error, color = MaterialTheme.colorScheme.error)
 }

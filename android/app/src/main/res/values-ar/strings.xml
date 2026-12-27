@@ -172,4 +172,13 @@
     <string name="log">سجل الدخول</string>
     <string name="dashboard">لوحة القيادة</string>
     <string name="close">معالجة</string>
+    <string name="unlock">فتح القفل</string>
+    <string name="app_lock">قفل التطبيق</string>
+    <string name="e_network">تعذر الاتصال. تحققي من الشبكة.</string>
+    <string name="e_auth">الرمز أو كلمة السر غير صحيحة، أو انتهت الجلسة.</string>
+    <string name="e_forbidden">غير مسموح.</string>
+    <string name="e_missing">الحساب أو العنصر غير موجود.</string>
+    <string name="e_exists">هذا الحساب موجود.</string>
+    <string name="e_input">تحققي من المعطيات.</string>
+    <string name="e_other">حدث خطأ. أعيدي المحاولة.</string>
 </resources>

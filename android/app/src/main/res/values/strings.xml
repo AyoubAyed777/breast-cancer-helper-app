@@ -172,4 +172,13 @@
     <string name="log">Journal d’accès</string>
     <string name="dashboard">Tableau de bord</string>
     <string name="close">Traiter</string>
+    <string name="unlock">Déverrouiller</string>
+    <string name="app_lock">Verrouiller l’application</string>
+    <string name="e_network">Connexion impossible. Vérifiez votre réseau.</string>
+    <string name="e_auth">Code ou mot de passe incorrect, ou session expirée.</string>
+    <string name="e_forbidden">Accès non autorisé.</string>
+    <string name="e_missing">Compte ou élément introuvable.</string>
+    <string name="e_exists">Ce compte existe déjà.</string>
+    <string name="e_input">Vérifiez les champs saisis.</string>
+    <string name="e_other">Une erreur est survenue. Réessayez.</string>
 </resources>

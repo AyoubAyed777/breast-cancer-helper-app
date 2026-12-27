@@ -32,14 +32,14 @@ fun rememberCall(): ((suspend (String) -> Unit) -> Unit) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var error by remember { mutableStateOf("") }
-    if (error.isNotEmpty()) Text(stringResource(R.string.error, error), color = MaterialTheme.colorScheme.error)
+    if (error.isNotEmpty()) Text(error, color = MaterialTheme.colorScheme.error)
     return { block ->
         scope.launch {
             error = ""
             try {
                 block(loadToken(context) ?: "")
             } catch (e: Exception) {
-                error = e.message ?: e.toString()
+                error = friendly(context, e)
             }
         }
     }
@@ -88,6 +88,7 @@ fun Home(onLogout: () -> Unit) {
             OutlinedButton({ toggleLanguage(context); (context as Activity).recreate() }) {
                 Text(stringResource(R.string.switch_lang))
             }
+            LockSwitch()
             TextButton(onLogout) { Text(stringResource(R.string.logout)) }
         }
     }
