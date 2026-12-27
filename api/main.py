@@ -237,3 +237,7 @@ def safety_events(staff=Depends(require_role("Safety reviewer")), conn=Depends(d
 from m2m3 import router as m2m3_router  # noqa: E402
 
 app.include_router(m2m3_router)
+
+from m4m6 import router as m4m6_router  # noqa: E402
+
+app.include_router(m4m6_router)

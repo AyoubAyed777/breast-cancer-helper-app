@@ -111,4 +111,19 @@
         <item>أرق</item>
         <item>قلق</item>
     </string-array>
+    <string name="library">المكتبة</string>
+    <string name="directory">دليل الخدمات</string>
+    <string name="search">بحث</string>
+    <string name="topic">الموضوع</string>
+    <string name="sheet_lang">لغة المقالات</string>
+    <string name="all">الكل</string>
+    <string name="offline">دون اتصال: بيانات محفوظة</string>
+    <string name="source">المصدر: %1$s</string>
+    <string name="reviewed">تمت المراجعة في %1$s</string>
+    <string name="evidence">مستوى الدليل: %1$s</string>
+    <string name="fictional">محتوى خيالي – غير معتمد</string>
+    <string name="service_type">نوع الخدمة</string>
+    <string name="call">اتصال</string>
+    <string name="cost">التكلفة: %1$s</string>
+    <string name="verified">تم التحقق في %1$s</string>
 </resources>

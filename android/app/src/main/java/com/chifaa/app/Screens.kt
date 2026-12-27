@@ -63,12 +63,16 @@ fun Home(onLogout: () -> Unit) {
     when (page) {
         "profile" -> ProfileScreen()
         "health" -> HealthScreen()
+        "library" -> LibraryScreen()
+        "directory" -> DirectoryScreen()
         else -> {
             Text(stringResource(R.string.welcome), style = MaterialTheme.typography.headlineSmall)
             Button({ page = "profile" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.profile)) }
             if (healthAllowed) Button({ page = "health" }, Modifier.fillMaxWidth()) {
                 Text(stringResource(R.string.health))
             }
+            Button({ page = "library" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.library)) }
+            Button({ page = "directory" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.directory)) }
             OutlinedButton({ toggleLanguage(context); (context as Activity).recreate() }) {
                 Text(stringResource(R.string.switch_lang))
             }

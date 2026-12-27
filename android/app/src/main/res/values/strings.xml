@@ -111,4 +111,19 @@
         <item>Insomnie</item>
         <item>Anxiété</item>
     </string-array>
+    <string name="library">Bibliothèque</string>
+    <string name="directory">Annuaire des services</string>
+    <string name="search">Rechercher</string>
+    <string name="topic">Sujet</string>
+    <string name="sheet_lang">Langue des fiches</string>
+    <string name="all">Tous</string>
+    <string name="offline">Hors ligne : données enregistrées</string>
+    <string name="source">Source : %1$s</string>
+    <string name="reviewed">Revue le %1$s</string>
+    <string name="evidence">Niveau de preuve : %1$s</string>
+    <string name="fictional">Contenu fictif – non validé</string>
+    <string name="service_type">Type de service</string>
+    <string name="call">Appeler</string>
+    <string name="cost">Coût : %1$s</string>
+    <string name="verified">Vérifié le %1$s</string>
 </resources>
