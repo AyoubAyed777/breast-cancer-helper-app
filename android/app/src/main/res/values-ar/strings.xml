@@ -131,4 +131,16 @@
     <string name="send">إرسال</string>
     <string name="rate">قيّمي هذه الإجابة</string>
     <string name="me">أنت</string>
+    <string name="my_data">بياناتي</string>
+    <string name="withdraw">سحب</string>
+    <string name="export">تصدير بياناتي (JSON)</string>
+    <string name="exported">تم حفظ الملف</string>
+    <string name="delete">طلب حذف حسابي</string>
+    <string name="confirm">تأكيد طلب الحذف</string>
+    <string name="requested">تم تسجيل الطلب: %1$s</string>
+    <string-array name="purposes">
+        <item>استعمال الخدمة</item>
+        <item>البيانات الصحية</item>
+        <item>الاستبيان</item>
+    </string-array>
 </resources>

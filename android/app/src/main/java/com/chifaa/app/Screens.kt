@@ -65,6 +65,7 @@ fun Home(onLogout: () -> Unit) {
         "health" -> HealthScreen()
         "library" -> LibraryScreen()
         "chat" -> ChatScreen()
+        "data" -> DataScreen()
         "directory" -> DirectoryScreen()
         else -> {
             Text(stringResource(R.string.welcome), style = MaterialTheme.typography.headlineSmall)
@@ -75,6 +76,7 @@ fun Home(onLogout: () -> Unit) {
             Button({ page = "chat" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.chat)) }
             Button({ page = "library" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.library)) }
             Button({ page = "directory" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.directory)) }
+            Button({ page = "data" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.my_data)) }
             OutlinedButton({ toggleLanguage(context); (context as Activity).recreate() }) {
                 Text(stringResource(R.string.switch_lang))
             }

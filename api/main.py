@@ -245,3 +245,7 @@ app.include_router(m4m6_router)
 from m5 import router as m5_router  # noqa: E402
 
 app.include_router(m5_router)
+
+from m7 import router as m7_router  # noqa: E402
+
+app.include_router(m7_router)

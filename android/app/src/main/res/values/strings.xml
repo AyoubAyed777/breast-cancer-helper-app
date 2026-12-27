@@ -131,4 +131,16 @@
     <string name="send">Envoyer</string>
     <string name="rate">Notez cette réponse</string>
     <string name="me">Vous</string>
+    <string name="my_data">Mes données</string>
+    <string name="withdraw">Retirer</string>
+    <string name="export">Exporter mes données (JSON)</string>
+    <string name="exported">Fichier enregistré</string>
+    <string name="delete">Demander la suppression de mon compte</string>
+    <string name="confirm">Confirmer la demande de suppression</string>
+    <string name="requested">Demande enregistrée : %1$s</string>
+    <string-array name="purposes">
+        <item>Utilisation du service</item>
+        <item>Données de santé</item>
+        <item>Enquête</item>
+    </string-array>
 </resources>
