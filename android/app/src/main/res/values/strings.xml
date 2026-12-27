@@ -143,4 +143,18 @@
         <item>Données de santé</item>
         <item>Enquête</item>
     </string-array>
+    <string name="staff">Espace équipe</string>
+    <string name="username">Identifiant</string>
+    <string name="password">Mot de passe</string>
+    <string name="approve">Approuver</string>
+    <string name="retire">Retirer</string>
+    <string name="title">Titre</string>
+    <string name="text">Texte</string>
+    <string name="new_draft">Enregistrer en brouillon</string>
+    <string name="edit">Modifier</string>
+    <string name="take">Prendre en charge</string>
+    <string name="resolve">Résoudre</string>
+    <string name="outdated">À revérifier (plus de 12 mois)</string>
+    <string name="name">Nom</string>
+    <string name="verify">Enregistrer et vérifier</string>
 </resources>

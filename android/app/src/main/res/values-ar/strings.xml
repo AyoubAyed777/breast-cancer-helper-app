@@ -143,4 +143,18 @@
         <item>البيانات الصحية</item>
         <item>الاستبيان</item>
     </string-array>
+    <string name="staff">فضاء الفريق</string>
+    <string name="username">المعرف</string>
+    <string name="password">كلمة السر</string>
+    <string name="approve">اعتماد</string>
+    <string name="retire">سحب</string>
+    <string name="title">العنوان</string>
+    <string name="text">النص</string>
+    <string name="new_draft">حفظ كمسودة</string>
+    <string name="edit">تعديل</string>
+    <string name="take">التكفل</string>
+    <string name="resolve">حل</string>
+    <string name="outdated">يجب إعادة التحقق (أكثر من 12 شهرا)</string>
+    <string name="name">الاسم</string>
+    <string name="verify">حفظ وتحقق</string>
 </resources>

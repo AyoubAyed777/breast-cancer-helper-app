@@ -79,7 +79,9 @@ fun Onboarding() {
             Question(R.string.age_q, R.string.yes, R.string.no,
                 { step = "service" }, { step = "minor" })
             TextButton({ step = "login" }) { Text(stringResource(R.string.have_account)) }
+            TextButton({ step = "staff" }) { Text(stringResource(R.string.staff)) }
         }
+        "staff" -> BackOffice { step = "age" }
         "minor" -> Text(stringResource(R.string.minor))
         "service" -> {
             Text(stringResource(R.string.disclaimer))

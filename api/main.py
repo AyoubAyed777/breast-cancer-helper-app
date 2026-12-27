@@ -249,3 +249,7 @@ app.include_router(m5_router)
 from m7 import router as m7_router  # noqa: E402
 
 app.include_router(m7_router)
+
+from backoffice import router as staff_router  # noqa: E402
+
+app.include_router(staff_router)
