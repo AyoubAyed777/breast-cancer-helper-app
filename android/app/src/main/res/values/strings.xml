@@ -126,4 +126,9 @@
     <string name="call">Appeler</string>
     <string name="cost">Coût : %1$s</string>
     <string name="verified">Vérifié le %1$s</string>
+    <string name="chat">Compagnon</string>
+    <string name="message">Votre message</string>
+    <string name="send">Envoyer</string>
+    <string name="rate">Notez cette réponse</string>
+    <string name="me">Vous</string>
 </resources>

@@ -126,4 +126,9 @@
     <string name="call">اتصال</string>
     <string name="cost">التكلفة: %1$s</string>
     <string name="verified">تم التحقق في %1$s</string>
+    <string name="chat">المرافق</string>
+    <string name="message">رسالتك</string>
+    <string name="send">إرسال</string>
+    <string name="rate">قيّمي هذه الإجابة</string>
+    <string name="me">أنت</string>
 </resources>
