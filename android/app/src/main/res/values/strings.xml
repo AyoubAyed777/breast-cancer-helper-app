@@ -1,3 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CHIFAA</string>
+    <string name="age_q">Avez-vous 18 ans ou plus ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+    <string name="minor">Cette application est réservée aux adultes. Parlez-en à un adulte de confiance ou à un médecin.</string>
+    <string name="disclaimer">L’application ne pose aucun diagnostic et ne donne aucune posologie.</string>
+    <string name="c_service">Acceptez-vous l’utilisation de vos données pour fournir le service ?</string>
+    <string name="c_health">Acceptez-vous l’enregistrement de vos données de santé ?</string>
+    <string name="c_survey">Acceptez-vous de répondre à des enquêtes ?</string>
+    <string name="accept">J’accepte</string>
+    <string name="refuse">Je refuse</string>
+    <string name="service_needed">Sans cet accord, l’inscription est impossible.</string>
+    <string name="phone">Numéro de téléphone (8 chiffres)</string>
+    <string name="get_code">Recevoir le code</string>
+    <string name="code">Code reçu</string>
+    <string name="sms">SMS simulé : %1$s</string>
+    <string name="age_band">Tranche d’âge</string>
+    <string name="governorate">Gouvernorat</string>
+    <string name="language">Langue préférée</string>
+    <string name="register">Créer mon compte</string>
+    <string name="login">Se connecter</string>
+    <string name="new_account">Créer un compte</string>
+    <string name="have_account">J’ai déjà un compte</string>
+    <string name="welcome">Bienvenue dans CHIFAA</string>
+    <string name="error">Erreur : %1$s</string>
+    <string-array name="governorates">
+        <item>Tunis</item>
+        <item>Ariana</item>
+        <item>Ben Arous</item>
+        <item>Manouba</item>
+        <item>Nabeul</item>
+        <item>Zaghouan</item>
+        <item>Bizerte</item>
+        <item>Béja</item>
+        <item>Jendouba</item>
+        <item>Le Kef</item>
+        <item>Siliana</item>
+        <item>Sousse</item>
+        <item>Monastir</item>
+        <item>Mahdia</item>
+        <item>Sfax</item>
+        <item>Kairouan</item>
+        <item>Kasserine</item>
+        <item>Sidi Bouzid</item>
+        <item>Gabès</item>
+        <item>Médenine</item>
+        <item>Tataouine</item>
+        <item>Gafsa</item>
+        <item>Tozeur</item>
+        <item>Kébili</item>
+    </string-array>
+    <string name="profile">Mon profil</string>
+    <string name="health">Mon espace santé</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="switch_lang">العربية</string>
+    <string name="back">Retour</string>
+    <string name="save">Enregistrer</string>
+    <string name="saved">Enregistré</string>
+    <string name="cancer">Type de cancer</string>
+    <string name="phase">Étape du parcours</string>
+    <string name="since">Ancienneté du diagnostic</string>
+    <string name="year">Année du diagnostic (facultatif)</string>
+    <string name="facility">Structure de prise en charge</string>
+    <string name="fertility">Je souhaite des informations sur la fertilité</string>
+    <string name="treatments">Traitements</string>
+    <string name="checkin">Bilan du jour</string>
+    <string name="history">Historique</string>
+    <string-array name="cancers">
+        <item>Sein</item>
+        <item>Col de l’utérus</item>
+        <item>Autre</item>
+        <item>Je préfère ne pas répondre</item>
+    </string-array>
+    <string-array name="phases">
+        <item>Diagnostic</item>
+        <item>Traitement</item>
+        <item>Suivi</item>
+        <item>Après traitement</item>
+        <item>Je préfère ne pas répondre</item>
+    </string-array>
+    <string-array name="periods">
+        <item>Je préfère ne pas répondre</item>
+        <item>Moins d’un an</item>
+        <item>1–2 ans</item>
+        <item>3–5 ans</item>
+        <item>Plus de 5 ans</item>
+    </string-array>
+    <string-array name="facilities">
+        <item>Hôpital public</item>
+        <item>Clinique privée</item>
+        <item>À l’étranger</item>
+        <item>Je préfère ne pas répondre</item>
+    </string-array>
+    <string-array name="treatment_names">
+        <item>Chirurgie</item>
+        <item>Reconstruction</item>
+        <item>Chimiothérapie</item>
+        <item>Radiothérapie</item>
+        <item>Hormonothérapie</item>
+        <item>Thérapie ciblée</item>
+        <item>Immunothérapie</item>
+        <item>Je préfère ne pas répondre</item>
+    </string-array>
+    <string-array name="effects">
+        <item>Fatigue</item>
+        <item>Nausées</item>
+        <item>Douleur</item>
+        <item>Perte de cheveux</item>
+        <item>Insomnie</item>
+        <item>Anxiété</item>
+    </string-array>
 </resources>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CHIFAA</string>
+    <string name="age_q">هل عمرك 18 سنة أو أكثر؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="minor">هذا التطبيق مخصص للكبار. تحدثي مع شخص بالغ تثقين به أو مع طبيب.</string>
+    <string name="disclaimer">التطبيق لا يقدم أي تشخيص ولا أي جرعة دواء.</string>
+    <string name="c_service">هل توافقين على استعمال بياناتك لتقديم الخدمة؟</string>
+    <string name="c_health">هل توافقين على تسجيل بياناتك الصحية؟</string>
+    <string name="c_survey">هل توافقين على المشاركة في الاستبيانات؟</string>
+    <string name="accept">أوافق</string>
+    <string name="refuse">أرفض</string>
+    <string name="service_needed">دون هذه الموافقة لا يمكن التسجيل.</string>
+    <string name="phone">رقم الهاتف (8 أرقام)</string>
+    <string name="get_code">إرسال الرمز</string>
+    <string name="code">الرمز</string>
+    <string name="sms">رسالة تجريبية: %1$s</string>
+    <string name="age_band">الفئة العمرية</string>
+    <string name="governorate">الولاية</string>
+    <string name="language">اللغة المفضلة</string>
+    <string name="register">إنشاء حساب</string>
+    <string name="login">دخول</string>
+    <string name="new_account">حساب جديد</string>
+    <string name="have_account">لدي حساب</string>
+    <string name="welcome">مرحبا بك في شفاء</string>
+    <string name="error">خطأ: %1$s</string>
+    <string-array name="governorates">
+        <item>تونس</item>
+        <item>أريانة</item>
+        <item>بن عروس</item>
+        <item>منوبة</item>
+        <item>نابل</item>
+        <item>زغوان</item>
+        <item>بنزرت</item>
+        <item>باجة</item>
+        <item>جندوبة</item>
+        <item>الكاف</item>
+        <item>سليانة</item>
+        <item>سوسة</item>
+        <item>المنستير</item>
+        <item>المهدية</item>
+        <item>صفاقس</item>
+        <item>القيروان</item>
+        <item>القصرين</item>
+        <item>سيدي بوزيد</item>
+        <item>قابس</item>
+        <item>مدنين</item>
+        <item>تطاوين</item>
+        <item>قفصة</item>
+        <item>توزر</item>
+        <item>قبلي</item>
+    </string-array>
+    <string name="profile">ملفي الشخصي</string>
+    <string name="health">فضائي الصحي</string>
+    <string name="logout">خروج</string>
+    <string name="switch_lang">Français</string>
+    <string name="back">رجوع</string>
+    <string name="save">حفظ</string>
+    <string name="saved">تم الحفظ</string>
+    <string name="cancer">نوع السرطان</string>
+    <string name="phase">مرحلة العلاج</string>
+    <string name="since">منذ التشخيص</string>
+    <string name="year">سنة التشخيص (اختياري)</string>
+    <string name="facility">مكان العلاج</string>
+    <string name="fertility">أريد معلومات حول الخصوبة</string>
+    <string name="treatments">العلاجات</string>
+    <string name="checkin">متابعة اليوم</string>
+    <string name="history">السجل</string>
+    <string-array name="cancers">
+        <item>الثدي</item>
+        <item>عنق الرحم</item>
+        <item>آخر</item>
+        <item>أفضل عدم الإجابة</item>
+    </string-array>
+    <string-array name="phases">
+        <item>التشخيص</item>
+        <item>العلاج</item>
+        <item>المتابعة</item>
+        <item>ما بعد العلاج</item>
+        <item>أفضل عدم الإجابة</item>
+    </string-array>
+    <string-array name="periods">
+        <item>أفضل عدم الإجابة</item>
+        <item>أقل من سنة</item>
+        <item>1–2 سنوات</item>
+        <item>3–5 سنوات</item>
+        <item>أكثر من 5 سنوات</item>
+    </string-array>
+    <string-array name="facilities">
+        <item>مستشفى عمومي</item>
+        <item>مصحة خاصة</item>
+        <item>خارج البلاد</item>
+        <item>أفضل عدم الإجابة</item>
+    </string-array>
+    <string-array name="treatment_names">
+        <item>جراحة</item>
+        <item>ترميم</item>
+        <item>علاج كيميائي</item>
+        <item>علاج بالأشعة</item>
+        <item>علاج هرموني</item>
+        <item>علاج موجه</item>
+        <item>علاج مناعي</item>
+        <item>أفضل عدم الإجابة</item>
+    </string-array>
+    <string-array name="effects">
+        <item>تعب</item>
+        <item>غثيان</item>
+        <item>ألم</item>
+        <item>تساقط الشعر</item>
+        <item>أرق</item>
+        <item>قلق</item>
+    </string-array>
+</resources>

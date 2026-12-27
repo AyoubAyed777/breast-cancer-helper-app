@@ -231,3 +231,9 @@ def safety_events(staff=Depends(require_role("Safety reviewer")), conn=Depends(d
                     VALUES (%s, 'safety_events', 'list', 'Read', 'Safety follow-up')""", [staff])
     conn.commit()
     return rows
+
+
+# M2 and M3 (imported last: m2m3 uses the helpers above)
+from m2m3 import router as m2m3_router  # noqa: E402
+
+app.include_router(m2m3_router)
