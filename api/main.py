@@ -152,6 +152,8 @@ def login(body: Login, conn=Depends(db)):
                        [phone_hash(body.phone)]).fetchone()
     if not row:
         raise HTTPException(404, "No account")
+    conn.execute("UPDATE users SET last_active_date = CURRENT_DATE WHERE user_pid = %s", [row["user_pid"]])
+    conn.commit()
     return token(row["user_pid"], "user")
 
 
@@ -253,3 +255,7 @@ app.include_router(m7_router)
 from backoffice import router as staff_router  # noqa: E402
 
 app.include_router(staff_router)
+
+from bonus import router as bonus_router  # noqa: E402
+
+app.include_router(bonus_router)

@@ -49,6 +49,7 @@ fun rememberCall(): ((suspend (String) -> Unit) -> Unit) {
 fun Home(onLogout: () -> Unit) {
     var page by rememberSaveable { mutableStateOf("menu") }
     var healthAllowed by remember { mutableStateOf(false) }
+    var surveyAllowed by remember { mutableStateOf(false) }
     val context = LocalContext.current
     val call = rememberCall()
     LaunchedEffect(page) {
@@ -56,6 +57,9 @@ fun Home(onLogout: () -> Unit) {
             val list = JSONArray(request("GET", "/me/consents", token = token))
             healthAllowed = (0 until list.length()).map { list.getJSONObject(it) }.any {
                 it.getString("consent_purpose") == "Health data" && it.getString("consent_status") == "Given"
+            }
+            surveyAllowed = (0 until list.length()).map { list.getJSONObject(it) }.any {
+                it.getString("consent_purpose") == "Survey" && it.getString("consent_status") == "Given"
             }
         }
     }
@@ -66,6 +70,8 @@ fun Home(onLogout: () -> Unit) {
         "library" -> LibraryScreen()
         "chat" -> ChatScreen()
         "data" -> DataScreen()
+        "game" -> GameScreen()
+        "survey" -> SurveyScreen()
         "directory" -> DirectoryScreen()
         else -> {
             Text(stringResource(R.string.welcome), style = MaterialTheme.typography.headlineSmall)
@@ -76,6 +82,8 @@ fun Home(onLogout: () -> Unit) {
             Button({ page = "chat" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.chat)) }
             Button({ page = "library" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.library)) }
             Button({ page = "directory" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.directory)) }
+            Button({ page = "game" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.game)) }
+            if (surveyAllowed) Button({ page = "survey" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.survey)) }
             Button({ page = "data" }, Modifier.fillMaxWidth()) { Text(stringResource(R.string.my_data)) }
             OutlinedButton({ toggleLanguage(context); (context as Activity).recreate() }) {
                 Text(stringResource(R.string.switch_lang))

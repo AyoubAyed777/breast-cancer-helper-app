@@ -157,4 +157,19 @@
     <string name="outdated">À revérifier (plus de 12 mois)</string>
     <string name="name">Nom</string>
     <string name="verify">Enregistrer et vérifier</string>
+    <string name="game">Jeu éducatif</string>
+    <string name="survey">Enquête</string>
+    <string name="pre">Quiz avant le module</string>
+    <string name="post">Quiz après le module</string>
+    <string name="lesson">[Contenu fictif] L’application oriente vers un humain et ne remplace pas un médecin.</string>
+    <string name="next">Continuer</string>
+    <string name="score">Avant : %1$d, après : %2$d</string>
+    <string name="need">Besoin non couvert</string>
+    <string name="support">Source de soutien</string>
+    <string name="satisfaction">Satisfaction</string>
+    <string name="comment">Commentaire</string>
+    <string name="requests">Demandes</string>
+    <string name="log">Journal d’accès</string>
+    <string name="dashboard">Tableau de bord</string>
+    <string name="close">Traiter</string>
 </resources>

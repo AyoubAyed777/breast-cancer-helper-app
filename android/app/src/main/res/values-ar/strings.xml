@@ -157,4 +157,19 @@
     <string name="outdated">يجب إعادة التحقق (أكثر من 12 شهرا)</string>
     <string name="name">الاسم</string>
     <string name="verify">حفظ وتحقق</string>
+    <string name="game">لعبة تعليمية</string>
+    <string name="survey">استبيان</string>
+    <string name="pre">اختبار قبل الدرس</string>
+    <string name="post">اختبار بعد الدرس</string>
+    <string name="lesson">[محتوى خيالي] التطبيق يوجهك إلى شخص مختص ولا يعوض الطبيب.</string>
+    <string name="next">متابعة</string>
+    <string name="score">قبل: %1$d، بعد: %2$d</string>
+    <string name="need">حاجة غير ملباة</string>
+    <string name="support">مصدر الدعم</string>
+    <string name="satisfaction">الرضا</string>
+    <string name="comment">تعليق</string>
+    <string name="requests">الطلبات</string>
+    <string name="log">سجل الدخول</string>
+    <string name="dashboard">لوحة القيادة</string>
+    <string name="close">معالجة</string>
 </resources>

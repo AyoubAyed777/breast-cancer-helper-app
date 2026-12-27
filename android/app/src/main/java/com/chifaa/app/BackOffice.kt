@@ -43,12 +43,13 @@ fun BackOffice(onExit: () -> Unit) {
         "Content team" -> { Sheets(token, false); Directory(token) }
         "Clinical reviewer" -> Sheets(token, true)
         "Safety reviewer" -> Safety(token)
+        "Data steward", "Admin" -> Steward(token)
         else -> Text(role)
     }
 }
 
 @Composable
-private fun rememberList(token: String, path: String): Pair<List<JSONObject>, () -> Unit> {
+fun rememberList(token: String, path: String): Pair<List<JSONObject>, () -> Unit> {
     var items by remember { mutableStateOf(listOf<JSONObject>()) }
     var version by remember { mutableIntStateOf(0) }
     val call = rememberCall()
