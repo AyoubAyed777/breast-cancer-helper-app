@@ -48,7 +48,7 @@ fun DataScreen() {
         OutlinedCard(Modifier.fillMaxWidth()) {
             Column(Modifier.fillMaxWidth()) {
                 Text("${names.getOrElse(PURPOSES.indexOf(purpose)) { purpose }} (${c.getString("consent_version")})")
-                Text("${c.getString("given_at").take(10)} · ${c.getString("consent_status")}")
+                Text("${c.getString("given_at").take(10)} · ${tr(c.getString("consent_status"))}")
                 if (given) TextButton({
                     call { token ->
                         request("DELETE", "/me/consents/${c.getString("consent_id")}", token = token)

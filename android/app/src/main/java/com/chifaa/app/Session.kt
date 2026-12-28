@@ -5,6 +5,8 @@ import android.content.res.Configuration
 import android.security.keystore.KeyGenParameterSpec
 import android.security.keystore.KeyProperties
 import android.util.Base64
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.res.stringArrayResource
 import java.security.KeyStore
 import java.util.Locale
 import javax.crypto.Cipher
@@ -45,6 +47,7 @@ fun localized(base: Context): Context {
     val config = Configuration(base.resources.configuration)
     val locale = Locale(prefs(base).getString("lang", "fr")!!)
     config.setLocale(locale)
+    config.fontScale *= prefs(base).getFloat("scale", 1f)
     config.setLayoutDirection(locale)
     return base.createConfigurationContext(config)
 }
@@ -52,4 +55,16 @@ fun localized(base: Context): Context {
 fun toggleLanguage(c: Context) {
     val next = if (prefs(c).getString("lang", "fr") == "fr") "ar" else "fr"
     prefs(c).edit().putString("lang", next).commit()
+}
+
+fun nextTextSize(c: Context) {
+    val next = when (prefs(c).getFloat("scale", 1f)) { 1f -> 1.2f; 1.2f -> 1.4f; else -> 1f }
+    prefs(c).edit().putFloat("scale", next).commit()
+}
+
+/** Translated label of a database code, or the code itself. */
+@Composable
+fun tr(code: String): String {
+    val i = stringArrayResource(R.array.codes).indexOf(code)
+    return if (i < 0) code else stringArrayResource(R.array.code_labels)[i]
 }

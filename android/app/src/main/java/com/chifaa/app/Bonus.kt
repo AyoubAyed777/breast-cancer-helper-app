@@ -102,7 +102,7 @@ fun Steward(token: String) {
             when (tab) {
                 0 -> {
                     val id = o.getString("request_id")
-                    Text("$id · ${o.getString("record_type")} · ${o.getString("received_at")}")
+                    Text("$id · ${tr(o.getString("record_type"))} · ${o.getString("received_at")}")
                     if (o.isNull("closed_at")) TextButton({
                         call { request("POST", "/staff/requests/$id/close", token = token); reload() }
                     }) { Text(stringResource(R.string.close)) }

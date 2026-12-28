@@ -181,4 +181,95 @@
     <string name="e_exists">هذا الحساب موجود.</string>
     <string name="e_input">تحققي من المعطيات.</string>
     <string name="e_other">حدث خطأ. أعيدي المحاولة.</string>
+    <string-array name="codes">
+        <item>Darija</item>
+        <item>French</item>
+        <item>MSA</item>
+        <item>Mixed</item>
+        <item>Oncology</item>
+        <item>Psychological</item>
+        <item>Legal</item>
+        <item>Fertility</item>
+        <item>Financial</item>
+        <item>Peers</item>
+        <item>Prosthetics and wigs</item>
+        <item>Transport</item>
+        <item>CNAM help</item>
+        <item>Free</item>
+        <item>Covered by CNAM</item>
+        <item>Paid</item>
+        <item>Unknown</item>
+        <item>Given</item>
+        <item>Withdrawn</item>
+        <item>Expired</item>
+        <item>Information</item>
+        <item>Emotional</item>
+        <item>Practical</item>
+        <item>Other</item>
+        <item>Family</item>
+        <item>Association</item>
+        <item>Clinician</item>
+        <item>Online</item>
+        <item>Draft</item>
+        <item>Clinically approved</item>
+        <item>Retired</item>
+        <item>Open</item>
+        <item>In progress</item>
+        <item>Resolved</item>
+        <item>Closed</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Critical</item>
+        <item>Access request</item>
+        <item>Rectification</item>
+        <item>Deletion request</item>
+        <item>Expert opinion</item>
+    </string-array>
+    <string-array name="code_labels">
+        <item>الدارجة</item>
+        <item>الفرنسية</item>
+        <item>العربية الفصحى</item>
+        <item>مختلطة</item>
+        <item>علاج الأورام</item>
+        <item>نفسي</item>
+        <item>قانوني</item>
+        <item>الخصوبة</item>
+        <item>مالي</item>
+        <item>مجموعات الدعم</item>
+        <item>البدائل والشعر المستعار</item>
+        <item>النقل</item>
+        <item>مساعدة الكنام</item>
+        <item>مجاني</item>
+        <item>على حساب الكنام</item>
+        <item>بمقابل</item>
+        <item>غير معروف</item>
+        <item>ممنوح</item>
+        <item>مسحوب</item>
+        <item>منتهي</item>
+        <item>معلومات</item>
+        <item>عاطفي</item>
+        <item>عملي</item>
+        <item>آخر</item>
+        <item>العائلة</item>
+        <item>جمعية</item>
+        <item>الإطار الطبي</item>
+        <item>الإنترنت</item>
+        <item>مسودة</item>
+        <item>معتمد طبيا</item>
+        <item>مسحوبة</item>
+        <item>مفتوح</item>
+        <item>قيد المعالجة</item>
+        <item>تم الحل</item>
+        <item>مغلق</item>
+        <item>منخفضة</item>
+        <item>متوسطة</item>
+        <item>عالية</item>
+        <item>حرجة</item>
+        <item>طلب اطلاع</item>
+        <item>تصحيح</item>
+        <item>طلب حذف</item>
+        <item>رأي خبير</item>
+    </string-array>
+    <string name="text_size">حجم الخط</string>
 </resources>

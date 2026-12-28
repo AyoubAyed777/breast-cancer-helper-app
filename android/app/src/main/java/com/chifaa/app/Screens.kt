@@ -2,6 +2,7 @@ package com.chifaa.app
 
 import android.app.Activity
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -88,6 +89,9 @@ fun Home(onLogout: () -> Unit) {
             OutlinedButton({ toggleLanguage(context); (context as Activity).recreate() }) {
                 Text(stringResource(R.string.switch_lang))
             }
+            OutlinedButton({ nextTextSize(context); (context as Activity).recreate() }) {
+                Text(stringResource(R.string.text_size))
+            }
             LockSwitch()
             TextButton(onLogout) { Text(stringResource(R.string.logout)) }
         }
@@ -126,8 +130,9 @@ fun ProfileScreen() {
 
 @Composable
 fun Check(label: String, checked: Boolean, onChange: (Boolean) -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Checkbox(checked, onChange)
+    Row(Modifier.fillMaxWidth().toggleable(checked, onValueChange = onChange),
+        verticalAlignment = Alignment.CenterVertically) {
+        Checkbox(checked, null)
         Text(label)
     }
 }

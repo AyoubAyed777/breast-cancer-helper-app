@@ -181,4 +181,95 @@
     <string name="e_exists">Ce compte existe déjà.</string>
     <string name="e_input">Vérifiez les champs saisis.</string>
     <string name="e_other">Une erreur est survenue. Réessayez.</string>
+    <string-array name="codes">
+        <item>Darija</item>
+        <item>French</item>
+        <item>MSA</item>
+        <item>Mixed</item>
+        <item>Oncology</item>
+        <item>Psychological</item>
+        <item>Legal</item>
+        <item>Fertility</item>
+        <item>Financial</item>
+        <item>Peers</item>
+        <item>Prosthetics and wigs</item>
+        <item>Transport</item>
+        <item>CNAM help</item>
+        <item>Free</item>
+        <item>Covered by CNAM</item>
+        <item>Paid</item>
+        <item>Unknown</item>
+        <item>Given</item>
+        <item>Withdrawn</item>
+        <item>Expired</item>
+        <item>Information</item>
+        <item>Emotional</item>
+        <item>Practical</item>
+        <item>Other</item>
+        <item>Family</item>
+        <item>Association</item>
+        <item>Clinician</item>
+        <item>Online</item>
+        <item>Draft</item>
+        <item>Clinically approved</item>
+        <item>Retired</item>
+        <item>Open</item>
+        <item>In progress</item>
+        <item>Resolved</item>
+        <item>Closed</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Critical</item>
+        <item>Access request</item>
+        <item>Rectification</item>
+        <item>Deletion request</item>
+        <item>Expert opinion</item>
+    </string-array>
+    <string-array name="code_labels">
+        <item>Darija</item>
+        <item>Français</item>
+        <item>Arabe standard</item>
+        <item>Mixte</item>
+        <item>Oncologie</item>
+        <item>Psychologique</item>
+        <item>Juridique</item>
+        <item>Fertilité</item>
+        <item>Financier</item>
+        <item>Pairs</item>
+        <item>Prothèses et perruques</item>
+        <item>Transport</item>
+        <item>Aide CNAM</item>
+        <item>Gratuit</item>
+        <item>Pris en charge par la CNAM</item>
+        <item>Payant</item>
+        <item>Inconnu</item>
+        <item>Donné</item>
+        <item>Retiré</item>
+        <item>Expiré</item>
+        <item>Information</item>
+        <item>Émotionnel</item>
+        <item>Pratique</item>
+        <item>Autre</item>
+        <item>Famille</item>
+        <item>Association</item>
+        <item>Soignant</item>
+        <item>En ligne</item>
+        <item>Brouillon</item>
+        <item>Approuvé cliniquement</item>
+        <item>Retirée</item>
+        <item>Ouvert</item>
+        <item>En cours</item>
+        <item>Résolu</item>
+        <item>Clos</item>
+        <item>Faible</item>
+        <item>Moyenne</item>
+        <item>Élevée</item>
+        <item>Critique</item>
+        <item>Demande d’accès</item>
+        <item>Correction</item>
+        <item>Demande de suppression</item>
+        <item>Avis d’expert</item>
+    </string-array>
+    <string name="text_size">Taille du texte</string>
 </resources>

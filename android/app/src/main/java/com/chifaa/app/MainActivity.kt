@@ -122,11 +122,11 @@ fun Picker(label: Int, options: List<String>, selected: Int, onSelect: (Int) -> 
     var open by remember { mutableStateOf(false) }
     Box {
         OutlinedButton({ open = true }, Modifier.fillMaxWidth()) {
-            Text("${stringResource(label)} : ${options[selected]}")
+            Text("${stringResource(label)} : ${tr(options[selected])}")
         }
         DropdownMenu(open, { open = false }) {
             options.forEachIndexed { i, o ->
-                DropdownMenuItem({ Text(o) }, { onSelect(i); open = false })
+                DropdownMenuItem({ Text(tr(o)) }, { onSelect(i); open = false })
             }
         }
     }

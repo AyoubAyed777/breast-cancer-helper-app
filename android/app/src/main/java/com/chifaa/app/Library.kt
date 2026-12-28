@@ -61,7 +61,7 @@ fun LibraryScreen() {
         Text(sheet.getString("content_text"))
         Text(stringResource(R.string.source, sheet.getString("source_reference")))
         Text(stringResource(R.string.reviewed, sheet.getString("review_date")))
-        Text(stringResource(R.string.evidence, sheet.optString("evidence_level")))
+        Text(stringResource(R.string.evidence, tr(sheet.optString("evidence_level"))))
         return
     }
 
@@ -122,10 +122,10 @@ fun DirectoryScreen() {
             Column(Modifier.padding(16.dp)) {
                 fun field(key: String) = if (o.isNull(key)) "—" else o.getString(key)
                 Text(field("org_name"), style = MaterialTheme.typography.titleMedium)
-                Text(field("service_type"))
+                Text(tr(field("service_type")))
                 Text(field("address"))
                 Text(field("languages"))
-                Text(stringResource(R.string.cost, field("cost")))
+                Text(stringResource(R.string.cost, tr(field("cost"))))
                 Text(stringResource(R.string.verified, field("verified_date")))
                 val phone = field("contact_phone")
                 if (phone != "—") Button({

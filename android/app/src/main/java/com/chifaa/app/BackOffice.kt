@@ -94,7 +94,7 @@ private fun Sheets(token: String, canReview: Boolean) {
         fun act(action: String) = call { request("POST", "/staff/content/$id/$action", token = token); reload() }
         OutlinedCard(Modifier.fillMaxWidth()) {
             Column(Modifier.padding(12.dp)) {
-                Text("$id ${s.getString("content_version")} · $status")
+                Text("$id ${s.getString("content_version")} · ${tr(status)}")
                 Text(s.getString("title"), style = MaterialTheme.typography.titleMedium)
                 Text(s.getString("content_text"))
                 Row {
@@ -121,7 +121,7 @@ private fun Safety(token: String) {
         }
         OutlinedCard(Modifier.fillMaxWidth()) {
             Column(Modifier.padding(12.dp)) {
-                Text("${e.getString("severity")} · ${e.getString("event_status")}")
+                Text("${tr(e.getString("severity"))} · ${tr(e.getString("event_status"))}")
                 Text(e.getString("flagged_at").take(16))
                 if (!e.isNull("resolved_at")) {
                     val minutes = java.time.Duration.between(
